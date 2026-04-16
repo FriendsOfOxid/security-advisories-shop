@@ -9,5 +9,8 @@
       "role": "maintainer",
       "email": "support@shopmodule.com"
     }
-  ]
+  ],
+  "conflict": {
+    "oxid-esales/oxideshop-ce": "6.0.0"
+  }
 }
