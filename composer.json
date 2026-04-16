@@ -1,0 +1,13 @@
+{
+  "name": "friendsofoxid/security-advisories-shop",
+  "description": "Security advisory metapackage for shop packages in OXID eShop projects",
+  "type": "metapackage",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "D3 team",
+      "role": "maintainer",
+      "email": "support@shopmodule.com"
+    }
+  ]
+}
